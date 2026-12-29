@@ -6,9 +6,9 @@
     <title>Ber Months &amp; Bright Lights: The Filipino Christmas Spirit</title>
     <style>
         /* =========================================================
-           1. PAGE & FESTIVE BACKGROUND ("Background" in sketch)
+           1. PAGE & FESTIVE BACKGROUND
         ========================================================== */
-        * {
+        *, *::before, *::after {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
@@ -22,7 +22,6 @@
             align-items: center;
             justify-content: center;
             padding: 24px 16px;
-            /* Festive deep midnight & parol glow background */
             background-color: #0b1624;
             background-image:
                 radial-gradient(circle at 15% 20%, rgba(251, 191, 36, 0.25) 2px, transparent 3px),
@@ -32,7 +31,6 @@
                 radial-gradient(ellipse at top, #2c141d 0%, #0d2424 50%, #09111c 100%);
         }
 
-        /* Main Double-Bordered Portal Frame (Matches hand-drawn sketch) */
         .portal-wrapper {
             width: 100%;
             max-width: 960px;
@@ -42,11 +40,11 @@
             padding: 28px;
             box-shadow:
                 0 20px 50px rgba(0, 0, 0, 0.65),
-                12px 12px 0px rgba(245, 158, 11, 0.22); /* Double-frame depth */
+                12px 12px 0px rgba(245, 158, 11, 0.22);
         }
 
         /* =========================================================
-           2. TOP HEADER ("Big head" on Left | "TITLE" & "name")
+           2. TOP HEADER
         ========================================================== */
         header {
             display: flex;
@@ -57,7 +55,6 @@
             border-bottom: 2px solid rgba(251, 191, 36, 0.25);
         }
 
-        /* Circular "Big head" Emblem */
         figure.big-head {
             width: 124px;
             height: 124px;
@@ -90,7 +87,6 @@
             font-style: italic;
         }
 
-        /* Rectangular "name" Box under TITLE */
         .name-box {
             display: inline-block;
             width: 100%;
@@ -105,7 +101,7 @@
         }
 
         /* =========================================================
-           3. MIDDLE SECTION ("GIF" | "Abstract" | "GIF")
+           3. MIDDLE SECTION
         ========================================================== */
         main.middle-row {
             display: grid;
@@ -115,7 +111,20 @@
             padding: 30px 0;
         }
 
-        /* Center Rectangular "Abstract" Box */
+        figure.gif-circle {
+            width: 124px;
+            height: 124px;
+            margin: 0 auto;
+            border-radius: 50%;
+            border: 2.5px solid rgba(251, 191, 36, 0.7);
+            background: rgba(9, 17, 28, 0.85);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            box-shadow: 0 0 18px rgba(251, 191, 36, 0.22);
+        }
+
         article.abstract-box {
             border: 2px solid rgba(251, 191, 36, 0.45);
             border-radius: 18px;
@@ -144,7 +153,7 @@
         }
 
         /* =========================================================
-           4. BOTTOM HYPERLINK BAR ("pdf" | "ppt" | "video" | "Question")
+           4. BOTTOM HYPERLINK BAR
         ========================================================== */
         nav.bottom-links {
             border-top: 2px solid rgba(251, 191, 36, 0.25);
@@ -178,7 +187,7 @@
         }
 
         /* =========================================================
-           5. PURE CSS TARGET PANELS (Opens when clicking pdf/ppt/video/Question)
+           5. PURE CSS TARGET PANELS
         ========================================================== */
         section.resource-panel {
             display: none;
@@ -219,15 +228,6 @@
             border-radius: 8px;
         }
 
-        .panel-list {
-            padding-left: 20px;
-            margin-top: 8px;
-        }
-
-        .panel-list li {
-            margin-bottom: 6px;
-        }
-
         details {
             margin-top: 10px;
             padding: 10px 14px;
@@ -249,7 +249,6 @@
             color: rgba(253, 230, 138, 0.65);
         }
 
-        /* Responsive Layout for Mobile & Tablet */
         @media (max-width: 768px) {
             header {
                 flex-direction: column;
@@ -268,16 +267,11 @@
 
     <div class="portal-wrapper" id="top">
 
-        <!-- =========================================================
-             ROW 1: HEADER ("Big head" + "TITLE" + "name")
-        ========================================================== -->
         <header>
-            <!-- Top-Left Circular "Big head" Emblem -->
             <figure class="big-head" aria-label="Festive Filipino Caroler Avatar">
-    <img src="pfp.jpg" alt="My photo" width="110" height="110" style="border-radius: 50%; object-fit: cover; object-position: top;">
-</figure>
+                <img src="pfp.jpg" alt="My photo" width="110" height="110" style="border-radius: 50%; object-fit: cover; object-position: top;">
+            </figure>
 
-            <!-- Top-Center/Right TITLE and Name -->
             <div class="title-group">
                 <h1>Ber Months <span>&amp;</span> Bright Lights</h1>
                 <p class="name-box" aria-label="Presenter Name">
@@ -286,17 +280,11 @@
             </div>
         </header>
 
-        <!-- =========================================================
-             ROW 2: MIDDLE SECTION ("GIF" | "Abstract" | "GIF")
-        ========================================================== -->
         <main class="middle-row">
-
-            <!-- Left Circular "GIF": Animated Glowing Capiz Parol -->
             <figure class="gif-circle">
-    <img src="sidil.gif" alt="Spinning Capiz Parol Star Lantern" width="96" height="96" style="border-radius: 50%; object-fit: cover;">
-</figure>
+                <img src="sidil.gif" alt="Spinning Capiz Parol Star Lantern" width="112" height="112" style="border-radius: 50%; object-fit: cover;">
+            </figure>
 
-            <!-- Center Box: "Abstract" -->
             <article class="abstract-box">
                 <h2>Abstract</h2>
                 <p>
@@ -307,15 +295,11 @@
                 </p>
             </article>
 
-            <!-- Right Circular "GIF": Animated Caroling & Musical Notes -->
             <figure class="gif-circle">
-    <img src="ekm.gif" alt="Spinning Capiz Parol Star Lantern" width="96" height="96" style="border-radius: 50%; object-fit: cover;">
-</figure>
+                <img src="ekm.gif" alt="Animated Caroling and Festive Lights" width="112" height="112" style="border-radius: 50%; object-fit: cover;">
+            </figure>
         </main>
 
-        <!-- =========================================================
-             ROW 3: BOTTOM HYPERLINKS ("pdf" | "ppt" | "video" | "Question")
-        ========================================================== -->
         <nav class="bottom-links" aria-label="Project Resources">
             <a href="#pdf">pdf</a>
             <a href="#ppt">ppt</a>
@@ -323,42 +307,42 @@
             <a href="#question">Question</a>
         </nav>
 
-        <!-- =========================================================
-             EXPANDABLE SECTIONS FOR THE 4 BOTTOM HYPERLINKS
-        ========================================================== -->
         <section id="pdf" class="resource-panel" aria-labelledby="pdf-heading">
-    <div class="panel-header">
-        <h3 id="pdf-heading">&#128196; Full Study Article (PDF)</h3>
-        <a href="#top" class="close-link">Close &times;</a>
-    </div>
-    <iframe 
-        src="Ber Months and Bright Lights_Goup 1.pdf" 
-        width="100%" 
-        height="650px" 
-        style="border: 1px solid #cbd5e1; border-radius: 8px;" 
-        title="Ber Months and Bright Lights PDF Article">
-        <p>Your browser can't display the PDF directly. <a href="your-article.pdf">Click here to download the PDF.</a></p>
-    </iframe>
-</section>
+            <div class="panel-header">
+                <h3 id="pdf-heading">&#128196; Full Study Article (PDF)</h3>
+                <a href="#top" class="close-link">Close &times;</a>
+            </div>
+            <iframe
+                src="Ber Months and Bright Lights_Goup 1.pdf"
+                width="100%"
+                height="650px"
+                style="border: 1px solid #cbd5e1; border-radius: 8px;"
+                title="Ber Months and Bright Lights PDF Article">
+                <p>Your browser can't display the PDF directly. <a href="Ber Months and Bright Lights_Goup 1.pdf">Click here to download the PDF.</a></p>
+            </iframe>
+        </section>
 
         <section id="ppt" class="resource-panel" aria-labelledby="ppt-heading">
-    <div class="panel-header">
-        <h3 id="ppt-heading">&#128202; Presentation Slides</h3>
-        <a href="#top" class="close-link">Close &times;</a>
-    </div>
-    <iframe src="prnt.pdf" width="100%" height="600px" style="border: 1px solid #cbd5e1; border-radius: 8px;"></iframe>
-</section>
+            <div class="panel-header">
+                <h3 id="ppt-heading">&#128202; Presentation Slides</h3>
+                <a href="#top" class="close-link">Close &times;</a>
+            </div>
+            <iframe src="prnt.pdf" width="100%" height="600px" style="border: 1px solid #cbd5e1; border-radius: 8px;" title="Presentation Slides"></iframe>
+        </section>
 
         <section id="video-section" class="resource-panel" aria-labelledby="video-title">
-    <div class="panel-header">
-        <h3 id="video-title">&#127909; Presentation Video</h3>
-        <a href="#top" class="close-link">Close &times;</a>
-    </div>
-    <video width="100%" height="600" controls style="border: 1px solid #cbd5e1; border-radius: 8px; background: #000;">
-        <source src="https://drive.google.com/file/d/1CGgy9TjZ6QpWTgAQ8y04xbFg2DAB0dP0/view?usp=drive_link" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
-</section>
+            <div class="panel-header">
+                <h3 id="video-title">&#127909; Presentation Video</h3>
+                <a href="#top" class="close-link">Close &times;</a>
+            </div>
+            <iframe
+                src="https://drive.google.com/file/d/1CGgy9TjZ6QpWTgAQ8y04xbFg2DAB0dP0/preview"
+                width="100%"
+                height="600px"
+                allow="autoplay"
+                style="border: 1px solid #cbd5e1; border-radius: 8px; background: #000;"
+                title="Presentation Video"></iframe>
+        </section>
 
         <section id="question" class="resource-panel" aria-labelledby="question-heading">
             <div class="panel-header">
