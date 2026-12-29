@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ber Months &amp; Bright Lights: The Filipino Christmas Spirit</title>
+    <style>
+        /* =========================================================
+           1. PAGE & FESTIVE BACKGROUND ("Background" in sketch)
+        ========================================================== */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            color: #fffbeb;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px 16px;
+            /* Festive deep midnight & parol glow background */
+            background-color: #0b1624;
+            background-image:
+                radial-gradient(circle at 15% 20%, rgba(251, 191, 36, 0.25) 2px, transparent 3px),
+                radial-gradient(circle at 82% 18%, rgba(239, 68, 68, 0.3) 2px, transparent 3px),
+                radial-gradient(circle at 25% 80%, rgba(16, 185, 129, 0.28) 2px, transparent 3px),
+                radial-gradient(circle at 75% 75%, rgba(251, 191, 36, 0.25) 2px, transparent 3px),
+                radial-gradient(ellipse at top, #2c141d 0%, #0d2424 50%, #09111c 100%);
+        }
+
+        /* Main Double-Bordered Portal Frame (Matches hand-drawn sketch) */
+        .portal-wrapper {
+            width: 100%;
+            max-width: 960px;
+            background: rgba(16, 29, 46, 0.94);
+            border: 2px solid rgba(251, 191, 36, 0.55);
+            border-radius: 24px;
+            padding: 28px;
+            box-shadow:
+                0 20px 50px rgba(0, 0, 0, 0.65),
+                12px 12px 0px rgba(245, 158, 11, 0.22); /* Double-frame depth */
+        }
+
+        /* =========================================================
+           2. TOP HEADER ("Big head" on Left | "TITLE" & "name")
+        ========================================================== */
+        header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 24px;
+            padding-bottom: 24px;
+            border-bottom: 2px solid rgba(251, 191, 36, 0.25);
+        }
+
+        /* Circular "Big head" Emblem */
+        figure.big-head {
+            width: 124px;
+            height: 124px;
+            border-radius: 50%;
+            border: 3px solid #fbbf24;
+            background: radial-gradient(circle, #991b1b, #1e293b);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            flex-shrink: 0;
+            box-shadow: 0 0 22px rgba(251, 191, 36, 0.35);
+        }
+
+        .title-group {
+            flex: 1;
+            min-width: 240px;
+        }
+
+        .title-group h1 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(1.75rem, 3.5vw, 2.65rem);
+            color: #ffffff;
+            line-height: 1.15;
+            margin-bottom: 12px;
+        }
+
+        .title-group h1 span {
+            color: #fbbf24;
+            font-style: italic;
+        }
+
+        /* Rectangular "name" Box under TITLE */
+        .name-box {
+            display: inline-block;
+            width: 100%;
+            max-width: 480px;
+            padding: 10px 16px;
+            border-radius: 12px;
+            border: 1.5px solid rgba(251, 191, 36, 0.5);
+            background: rgba(9, 17, 28, 0.75);
+            color: #fde68a;
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+
+        /* =========================================================
+           3. MIDDLE SECTION ("GIF" | "Abstract" | "GIF")
+        ========================================================== */
+        main.middle-row {
+            display: grid;
+            grid-template-columns: 165px 1fr 165px;
+            align-items: center;
+            gap: 22px;
+            padding: 30px 0;
+        }
+
+        /* Center Rectangular "Abstract" Box */
+        article.abstract-box {
+            border: 2px solid rgba(251, 191, 36, 0.45);
+            border-radius: 18px;
+            background: rgba(9, 17, 28, 0.82);
+            padding: 22px 24px;
+            line-height: 1.65;
+        }
+
+        article.abstract-box h2 {
+            font-family: Georgia, serif;
+            font-size: 1.35rem;
+            color: #fbbf24;
+            margin-bottom: 10px;
+            border-bottom: 1px solid rgba(251, 191, 36, 0.22);
+            padding-bottom: 6px;
+        }
+
+        article.abstract-box p {
+            font-size: 0.96rem;
+            color: #fef3c7;
+            margin-bottom: 10px;
+        }
+
+        article.abstract-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* =========================================================
+           4. BOTTOM HYPERLINK BAR ("pdf" | "ppt" | "video" | "Question")
+        ========================================================== */
+        nav.bottom-links {
+            border-top: 2px solid rgba(251, 191, 36, 0.25);
+            padding-top: 22px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+            text-align: center;
+        }
+
+        nav.bottom-links a {
+            display: block;
+            padding: 14px 10px;
+            border-radius: 14px;
+            border: 1.5px solid rgba(251, 191, 36, 0.4);
+            background: rgba(9, 17, 28, 0.75);
+            color: #fde68a;
+            font-size: 1.05rem;
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+            transition: background 0.2s, transform 0.2s;
+        }
+
+        nav.bottom-links a:hover,
+        nav.bottom-links a:focus {
+            background: rgba(185, 28, 28, 0.45);
+            border-color: #fbbf24;
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
+
+        /* =========================================================
+           5. PURE CSS TARGET PANELS (Opens when clicking pdf/ppt/video/Question)
+        ========================================================== */
+        section.resource-panel {
+            display: none;
+            margin-top: 22px;
+            padding: 22px;
+            border-radius: 16px;
+            border: 1.5px solid #fbbf24;
+            background: #0d1826;
+            line-height: 1.6;
+        }
+
+        section.resource-panel:target {
+            display: block;
+        }
+
+        .panel-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            border-bottom: 1px solid rgba(251, 191, 36, 0.25);
+            padding-bottom: 8px;
+        }
+
+        .panel-header h3 {
+            font-family: Georgia, serif;
+            color: #fbbf24;
+            font-size: 1.25rem;
+        }
+
+        .close-link {
+            color: #fca5a5;
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-decoration: none;
+            padding: 4px 10px;
+            border: 1px solid rgba(252, 165, 165, 0.4);
+            border-radius: 8px;
+        }
+
+        .panel-list {
+            padding-left: 20px;
+            margin-top: 8px;
+        }
+
+        .panel-list li {
+            margin-bottom: 6px;
+        }
+
+        details {
+            margin-top: 10px;
+            padding: 10px 14px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(251, 191, 36, 0.25);
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 700;
+            color: #fde68a;
+        }
+
+        footer {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 0.8rem;
+            color: rgba(253, 230, 138, 0.65);
+        }
+
+        /* Responsive Layout for Mobile & Tablet */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            main.middle-row {
+                grid-template-columns: 1fr;
+            }
+            nav.bottom-links {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portal-wrapper" id="top">
+
+        <!-- =========================================================
+             ROW 1: HEADER ("Big head" + "TITLE" + "name")
+        ========================================================== -->
+        <header>
+            <!-- Top-Left Circular "Big head" Emblem -->
+            <figure class="big-head" aria-label="Festive Filipino Caroler Avatar">
+    <img src="/media object/pfp.jpg" alt="My photo" width="110" height="110" style="border-radius: 50%; object-fit: cover; object-position: top;">
+</figure>
+
+            <!-- Top-Center/Right TITLE and Name -->
+            <div class="title-group">
+                <h1>Ber Months <span>&amp;</span> Bright Lights</h1>
+                <p class="name-box" aria-label="Presenter Name">
+                    Name: Group 1 &bull; The Filipino Christmas Spirit
+                </p>
+            </div>
+        </header>
+
+        <!-- =========================================================
+             ROW 2: MIDDLE SECTION ("GIF" | "Abstract" | "GIF")
+        ========================================================== -->
+        <main class="middle-row">
+
+            <!-- Left Circular "GIF": Animated Glowing Capiz Parol -->
+            <figure class="gif-circle">
+    <img src="/media object/sidil.gif" alt="Spinning Capiz Parol Star Lantern" width="96" height="96" style="border-radius: 50%; object-fit: cover;">
+</figure>
+
+            <!-- Center Box: "Abstract" -->
+            <article class="abstract-box">
+                <h2>Abstract</h2>
+                <p>
+                    Known as the <strong>world’s longest Christmas celebration</strong>, the holiday spirit in the Philippines begins on <strong>September 1st</strong>—the start of the <strong>“Ber” months</strong>. Families decorate early with glowing <strong>Capiz <em>parols</em></strong> (star lanterns) symbolizing hope and the Star of Bethlehem while classic carols fill the air.
+                </p>
+                <p>
+                    Throughout December, children go door-to-door for <strong><em>Pangangaroling</em></strong> using homemade bottle-cap (<em>tansan</em>) tambourines, communities attend the nine dawn masses of <strong><em>Simbang Gabi</em></strong> for warm <em>bibingka</em> and <em>puto bumbong</em>, and families gather at midnight for the festive <strong><em>Noche Buena</em></strong> feast.
+                </p>
+            </article>
+
+            <!-- Right Circular "GIF": Animated Caroling & Musical Notes -->
+            <figure class="gif-circle">
+    <img src="/media object/ekm.gif" alt="Spinning Capiz Parol Star Lantern" width="96" height="96" style="border-radius: 50%; object-fit: cover;">
+</figure>
+        </main>
+
+        <!-- =========================================================
+             ROW 3: BOTTOM HYPERLINKS ("pdf" | "ppt" | "video" | "Question")
+        ========================================================== -->
+        <nav class="bottom-links" aria-label="Project Resources">
+            <a href="#pdf">pdf</a>
+            <a href="#ppt">ppt</a>
+            <a href="#video-section">video</a>
+            <a href="#question">Question</a>
+        </nav>
+
+        <!-- =========================================================
+             EXPANDABLE SECTIONS FOR THE 4 BOTTOM HYPERLINKS
+        ========================================================== -->
+        <section id="pdf" class="resource-panel" aria-labelledby="pdf-heading">
+    <div class="panel-header">
+        <h3 id="pdf-heading">&#128196; Full Study Article (PDF)</h3>
+        <a href="#top" class="close-link">Close &times;</a>
+    </div>
+    <iframe 
+        src="/media object/Ber Months and Bright Lights_Goup 1.pdf" 
+        width="100%" 
+        height="650px" 
+        style="border: 1px solid #cbd5e1; border-radius: 8px;" 
+        title="Ber Months and Bright Lights PDF Article">
+        <p>Your browser can't display the PDF directly. <a href="your-article.pdf">Click here to download the PDF.</a></p>
+    </iframe>
+</section>
+
+        <section id="ppt" class="resource-panel" aria-labelledby="ppt-heading">
+    <div class="panel-header">
+        <h3 id="ppt-heading">&#128202; Presentation Slides</h3>
+        <a href="#top" class="close-link">Close &times;</a>
+    </div>
+    <iframe src="/media object/prnt.pdf" width="100%" height="600px" style="border: 1px solid #cbd5e1; border-radius: 8px;"></iframe>
+</section>
+
+        <section id="video-section" class="resource-panel" aria-labelledby="video-title">
+    <div class="panel-header">
+        <h3 id="video-title">&#127909; Presentation Video</h3>
+        <a href="#top" class="close-link">Close &times;</a>
+    </div>
+    <video width="100%" height="600" controls style="border: 1px solid #cbd5e1; border-radius: 8px; background: #000;">
+        <source src="/media%20object/presentationvid.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</section>
+
+        <section id="question" class="resource-panel" aria-labelledby="question-heading">
+            <div class="panel-header">
+                <h3 id="question-heading">&#10067; Review Questions &amp; Trivia</h3>
+                <a href="#top" class="close-link">Close &times;</a>
+            </div>
+            <details>
+                <summary>1. When does the Christmas season officially begin in the Philippines?</summary>
+                <p>On <strong>September 1st</strong>, marking the start of the four “Ber” months (September, October, November, and December).</p>
+            </details>
+            <details>
+                <summary>2. What does the traditional Filipino Parol symbolize?</summary>
+                <p>It symbolizes the <strong>Star of Bethlehem</strong> that guided the Three Wise Men, as well as light, hope, and Filipino craftsmanship.</p>
+            </details>
+            <details>
+                <summary>3. What is a “tansan” tambourine used for during Pangangaroling?</summary>
+                <p>Carolers flatten metal bottle caps (<em>tansan</em>) and string them onto wire to create rhythmic percussion instruments while singing house-to-house.</p>
+            </details>
+        </section>
+
+        <footer>
+            Ber Months &amp; Bright Lights
+        </footer>
+
+    </div>
+
+</body>
+</html>
